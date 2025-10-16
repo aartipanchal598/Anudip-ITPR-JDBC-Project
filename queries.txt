@@ -1,0 +1,14 @@
+CREATE DATABASE bankdb;
+
+USE bankdb;
+
+CREATE TABLE accounts (
+    acc_no INT PRIMARY KEY,
+    name VARCHAR(100),
+    balance DOUBLE
+);
+
+INSERT INTO accounts VALUES
+(101, 'Aarav', 5000),
+(102, 'Riya', 8000),
+(103, 'Kabir', 3000);
