@@ -1,2 +1,2 @@
 # Anudip-ITPR-JDBC-Project
-Hotel booking management system, using JDBC.
+Bank management system, using JDBC.
